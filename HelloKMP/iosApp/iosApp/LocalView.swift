@@ -1,19 +1,18 @@
 //
-//  ContentView.swift
+//  LocalView.swift
 //  iosApp
-//
-//  Created by Nouman Pervez on 01/12/26.
 //
 
 import SwiftUI
 import Shared
 
-struct ContentView: View {
-    
+// The original screen: greeting + counter from the shared Kotlin module.
+struct LocalView: View {
+
     @State var name: String = ""
     @State var count: Int32 = 0
     private let counter = Counter()
-    
+
     var body: some View {
         VStack(alignment: .leading, spacing: 32) {
             TextField("Your name", text: $name)
@@ -31,5 +30,5 @@ struct ContentView: View {
 }
 
 #Preview {
-    ContentView()
+    LocalView()
 }
